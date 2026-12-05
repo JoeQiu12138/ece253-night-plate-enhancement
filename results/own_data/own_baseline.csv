@@ -1,0 +1,725 @@
+original,car,condition,level,mean_luma,method,recognizer,exact,edit_errors,gt_len
+IMG_1246.HEIC,car01,ref,,79.1,identity,lprnet,0,4,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,identity,lprnet,0,7,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,gamma,lprnet,0,4,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,clahe,lprnet,0,6,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,clahe_gamma,lprnet,0,3,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,zero_dce,lprnet,0,3,7
+IMG_1248.HEIC,car01,dark,dark,5.0,identity,lprnet,0,4,7
+IMG_1248.HEIC,car01,dark,dark,5.0,gamma,lprnet,0,4,7
+IMG_1248.HEIC,car01,dark,dark,5.0,clahe,lprnet,0,5,7
+IMG_1248.HEIC,car01,dark,dark,5.0,clahe_gamma,lprnet,0,2,7
+IMG_1248.HEIC,car01,dark,dark,5.0,zero_dce,lprnet,0,2,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,gamma,lprnet,0,7,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,clahe_gamma,lprnet,0,7,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,zero_dce,lprnet,0,7,7
+IMG_1250.HEIC,car01,ref,,55.3,identity,lprnet,0,4,7
+IMG_1251.HEIC,car01,blur,heavy,60.1,identity,lprnet,0,8,7
+IMG_1252.HEIC,car01,blur,heavy,59.4,identity,lprnet,0,7,7
+IMG_1253.HEIC,car01,blur,mild,55.9,identity,lprnet,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,identity,lprnet,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,gamma,lprnet,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe,lprnet,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe_gamma,lprnet,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,zero_dce,lprnet,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,identity,lprnet,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,gamma,lprnet,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe,lprnet,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe_gamma,lprnet,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,zero_dce,lprnet,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,identity,lprnet,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,gamma,lprnet,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe,lprnet,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe_gamma,lprnet,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,zero_dce,lprnet,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,identity,lprnet,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,gamma,lprnet,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,clahe,lprnet,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,clahe_gamma,lprnet,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,zero_dce,lprnet,0,7,7
+IMG_1258.HEIC,car02,dark,dark,1.4,identity,lprnet,0,7,7
+IMG_1258.HEIC,car02,dark,dark,1.4,gamma,lprnet,0,6,7
+IMG_1258.HEIC,car02,dark,dark,1.4,clahe,lprnet,0,7,7
+IMG_1258.HEIC,car02,dark,dark,1.4,clahe_gamma,lprnet,0,6,7
+IMG_1258.HEIC,car02,dark,dark,1.4,zero_dce,lprnet,0,6,7
+IMG_1259.HEIC,car02,ref,,64.4,identity,lprnet,0,3,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,identity,lprnet,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,gamma,lprnet,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,clahe,lprnet,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,clahe_gamma,lprnet,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,zero_dce,lprnet,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,gamma,lprnet,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,clahe_gamma,lprnet,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,zero_dce,lprnet,0,7,7
+IMG_1262.HEIC,car02,blur,heavy,53.6,identity,lprnet,0,7,7
+IMG_1263.HEIC,car02,blur,mild,77.5,identity,lprnet,0,6,7
+IMG_1264.HEIC,car02,blur,mild,77.3,identity,lprnet,0,3,7
+IMG_1265.HEIC,car02,blur,mild,53.1,identity,lprnet,0,6,7
+IMG_1266.HEIC,car02,blur,heavy,63.5,identity,lprnet,0,7,7
+IMG_1267.HEIC,car02,blur,heavy,74.6,identity,lprnet,0,7,7
+IMG_1270.HEIC,car02,blur,heavy,76.6,identity,lprnet,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,identity,lprnet,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,gamma,lprnet,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,clahe,lprnet,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,clahe_gamma,lprnet,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,zero_dce,lprnet,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,identity,lprnet,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,gamma,lprnet,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,clahe,lprnet,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,clahe_gamma,lprnet,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,zero_dce,lprnet,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,identity,lprnet,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,gamma,lprnet,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,clahe,lprnet,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,clahe_gamma,lprnet,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,zero_dce,lprnet,0,7,7
+IMG_1277.HEIC,car04,ref,,69.4,identity,lprnet,0,6,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,identity,lprnet,0,6,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,gamma,lprnet,0,6,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,clahe,lprnet,0,6,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,clahe_gamma,lprnet,0,6,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,zero_dce,lprnet,0,6,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,identity,lprnet,0,6,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,gamma,lprnet,0,6,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,clahe,lprnet,0,6,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,clahe_gamma,lprnet,0,6,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,zero_dce,lprnet,0,7,7
+IMG_1280.HEIC,car04,blur,mild,32.3,identity,lprnet,0,5,7
+IMG_1281.HEIC,car04,blur,mild,36.4,identity,lprnet,0,3,7
+IMG_1282.HEIC,car04,ref,,37.2,identity,lprnet,0,3,7
+IMG_1283.HEIC,car04,blur,mild,45.5,identity,lprnet,0,7,7
+IMG_1286.HEIC,car04,blur,heavy,44.2,identity,lprnet,0,7,7
+IMG_1287.HEIC,car04,blur,heavy,42.7,identity,lprnet,0,7,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,identity,lprnet,0,6,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,gamma,lprnet,0,6,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,clahe,lprnet,0,6,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,clahe_gamma,lprnet,0,6,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,zero_dce,lprnet,0,6,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,identity,lprnet,0,6,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,gamma,lprnet,0,6,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,clahe,lprnet,0,6,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,clahe_gamma,lprnet,0,6,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,zero_dce,lprnet,0,6,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,identity,lprnet,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,gamma,lprnet,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,clahe,lprnet,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,clahe_gamma,lprnet,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,zero_dce,lprnet,0,7,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,identity,lprnet,0,7,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,gamma,lprnet,0,6,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,clahe,lprnet,0,7,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,clahe_gamma,lprnet,0,5,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,zero_dce,lprnet,0,6,7
+IMG_1292.HEIC,car05,ref,,53.0,identity,lprnet,0,2,7
+IMG_1293.HEIC,car05,blur,mild,51.4,identity,lprnet,0,6,7
+IMG_1294.HEIC,car05,blur,mild,52.6,identity,lprnet,0,7,7
+IMG_1296.HEIC,car05,blur,heavy,43.7,identity,lprnet,0,6,7
+IMG_1297.HEIC,car05,blur,heavy,45.6,identity,lprnet,0,7,7
+IMG_1298.HEIC,car05,blur,mild,43.5,identity,lprnet,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,identity,lprnet,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,gamma,lprnet,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,clahe,lprnet,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,clahe_gamma,lprnet,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,zero_dce,lprnet,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,identity,lprnet,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,gamma,lprnet,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,clahe,lprnet,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,clahe_gamma,lprnet,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,zero_dce,lprnet,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,identity,lprnet,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,gamma,lprnet,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,clahe,lprnet,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,clahe_gamma,lprnet,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,zero_dce,lprnet,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,gamma,lprnet,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,clahe_gamma,lprnet,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,zero_dce,lprnet,0,7,7
+IMG_1303.HEIC,car06,ref,,23.7,identity,lprnet,0,4,7
+IMG_1305.HEIC,car06,blur,mild,26.3,identity,lprnet,0,7,7
+IMG_1306.HEIC,car06,blur,mild,25.9,identity,lprnet,0,7,7
+IMG_1307.HEIC,car06,blur,mild,26.4,identity,lprnet,0,6,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,identity,lprnet,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,gamma,lprnet,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,clahe,lprnet,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,clahe_gamma,lprnet,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,zero_dce,lprnet,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,identity,lprnet,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,gamma,lprnet,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,clahe,lprnet,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,clahe_gamma,lprnet,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,zero_dce,lprnet,0,7,7
+IMG_1312.HEIC,car07,ref,,27.6,identity,lprnet,0,4,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,identity,lprnet,0,7,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,gamma,lprnet,0,6,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,clahe,lprnet,0,7,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,clahe_gamma,lprnet,0,7,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,zero_dce,lprnet,0,7,7
+IMG_1314.HEIC,car07,dark,dark,1.0,identity,lprnet,0,7,7
+IMG_1314.HEIC,car07,dark,dark,1.0,gamma,lprnet,0,7,7
+IMG_1314.HEIC,car07,dark,dark,1.0,clahe,lprnet,0,6,7
+IMG_1314.HEIC,car07,dark,dark,1.0,clahe_gamma,lprnet,0,6,7
+IMG_1314.HEIC,car07,dark,dark,1.0,zero_dce,lprnet,0,7,7
+IMG_1316.HEIC,car07,blur,mild,29.9,identity,lprnet,0,7,7
+IMG_1318.HEIC,car07,blur,heavy,28.0,identity,lprnet,0,7,7
+IMG_1319.HEIC,car07,blur,mild,28.5,identity,lprnet,0,7,7
+IMG_1320.HEIC,car07,blur,mild,28.5,identity,lprnet,0,6,7
+IMG_1321.HEIC,car07,blur,heavy,25.9,identity,lprnet,0,6,7
+IMG_1323.HEIC,car07,blur,mild,26.3,identity,lprnet,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,identity,lprnet,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,gamma,lprnet,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,clahe,lprnet,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,clahe_gamma,lprnet,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,zero_dce,lprnet,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,identity,lprnet,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,gamma,lprnet,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,clahe,lprnet,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,clahe_gamma,lprnet,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,zero_dce,lprnet,0,7,7
+IMG_1326.HEIC,car08,ref,,29.2,identity,lprnet,0,5,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,identity,lprnet,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,gamma,lprnet,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,clahe,lprnet,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,clahe_gamma,lprnet,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,zero_dce,lprnet,0,7,7
+IMG_1328.HEIC,car08,dark,dark,1.0,identity,lprnet,0,7,7
+IMG_1328.HEIC,car08,dark,dark,1.0,gamma,lprnet,0,6,7
+IMG_1328.HEIC,car08,dark,dark,1.0,clahe,lprnet,0,7,7
+IMG_1328.HEIC,car08,dark,dark,1.0,clahe_gamma,lprnet,0,7,7
+IMG_1328.HEIC,car08,dark,dark,1.0,zero_dce,lprnet,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,gamma,lprnet,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,clahe_gamma,lprnet,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,zero_dce,lprnet,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,identity,lprnet,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,gamma,lprnet,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,clahe,lprnet,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,clahe_gamma,lprnet,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,zero_dce,lprnet,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,identity,lprnet,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,gamma,lprnet,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,clahe,lprnet,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,clahe_gamma,lprnet,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,zero_dce,lprnet,0,7,7
+IMG_1332.HEIC,car08,blur,heavy,27.3,identity,lprnet,0,8,7
+IMG_1334.HEIC,car08,blur,heavy,30.2,identity,lprnet,0,6,7
+IMG_1335.HEIC,car08,blur,mild,32.5,identity,lprnet,0,6,7
+IMG_1336.HEIC,car09,ref,,41.9,identity,lprnet,0,4,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,identity,lprnet,0,7,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,gamma,lprnet,0,7,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,clahe,lprnet,0,7,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,clahe_gamma,lprnet,0,7,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,zero_dce,lprnet,0,6,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,gamma,lprnet,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,clahe_gamma,lprnet,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,zero_dce,lprnet,0,7,7
+IMG_1339.HEIC,car09,blur,heavy,39.4,identity,lprnet,0,7,7
+IMG_1340.HEIC,car09,blur,mild,39.0,identity,lprnet,0,7,7
+IMG_1341.HEIC,car09,blur,mild,40.1,identity,lprnet,0,6,7
+IMG_1344.HEIC,car09,blur,heavy,38.8,identity,lprnet,0,7,7
+IMG_1346.HEIC,car10,ref,,30.7,identity,lprnet,0,5,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,identity,lprnet,0,7,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,gamma,lprnet,0,6,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,clahe,lprnet,0,7,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,clahe_gamma,lprnet,0,5,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,zero_dce,lprnet,0,7,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,identity,lprnet,0,7,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,gamma,lprnet,0,6,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,clahe,lprnet,0,6,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,clahe_gamma,lprnet,0,7,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,zero_dce,lprnet,0,7,7
+IMG_1349.HEIC,car10,blur,heavy,33.1,identity,lprnet,0,6,7
+IMG_1350.HEIC,car10,blur,heavy,35.0,identity,lprnet,0,7,7
+IMG_1351.HEIC,car10,blur,mild,34.5,identity,lprnet,0,7,7
+IMG_1352.HEIC,car10,blur,mild,34.9,identity,lprnet,0,6,7
+IMG_1353.HEIC,car10,blur,heavy,35.9,identity,lprnet,0,6,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,identity,lprnet,0,7,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,gamma,lprnet,0,6,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,clahe,lprnet,0,6,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,clahe_gamma,lprnet,0,5,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,zero_dce,lprnet,0,4,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,identity,lprnet,0,7,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,gamma,lprnet,0,7,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,clahe,lprnet,0,6,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,clahe_gamma,lprnet,0,7,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,zero_dce,lprnet,0,6,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,identity,lprnet,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,gamma,lprnet,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,clahe,lprnet,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,clahe_gamma,lprnet,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,zero_dce,lprnet,0,7,7
+IMG_1359.HEIC,car11,ref,,31.8,identity,lprnet,0,5,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,identity,lprnet,0,6,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,gamma,lprnet,0,5,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,clahe,lprnet,0,7,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,clahe_gamma,lprnet,0,4,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,zero_dce,lprnet,0,4,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,identity,lprnet,0,6,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,gamma,lprnet,0,7,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,clahe,lprnet,0,7,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,clahe_gamma,lprnet,0,7,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,zero_dce,lprnet,0,7,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,identity,lprnet,0,6,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,gamma,lprnet,0,5,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,clahe,lprnet,0,6,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,clahe_gamma,lprnet,0,4,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,zero_dce,lprnet,0,3,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,identity,lprnet,0,6,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,gamma,lprnet,0,6,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,clahe,lprnet,0,7,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,clahe_gamma,lprnet,0,6,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,zero_dce,lprnet,0,6,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,identity,lprnet,0,6,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,gamma,lprnet,0,6,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,clahe,lprnet,0,6,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,clahe_gamma,lprnet,0,6,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,zero_dce,lprnet,0,6,7
+IMG_1365.HEIC,car11,blur,mild,32.4,identity,lprnet,0,5,7
+IMG_1368.HEIC,car11,blur,heavy,35.1,identity,lprnet,0,7,7
+IMG_1369.HEIC,car11,blur,heavy,33.5,identity,lprnet,0,7,7
+IMG_1370.HEIC,car11,blur,heavy,33.4,identity,lprnet,0,6,7
+IMG_1371.HEIC,car12,ref,,45.2,identity,lprnet,0,5,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,identity,lprnet,0,7,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,gamma,lprnet,0,4,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,clahe,lprnet,0,6,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,clahe_gamma,lprnet,0,5,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,zero_dce,lprnet,0,5,7
+IMG_1373.HEIC,car13,ref,,46.6,identity,lprnet,0,4,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,gamma,lprnet,0,6,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,clahe_gamma,lprnet,0,6,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,zero_dce,lprnet,0,6,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,identity,lprnet,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,gamma,lprnet,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,clahe,lprnet,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,clahe_gamma,lprnet,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,zero_dce,lprnet,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,identity,lprnet,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,gamma,lprnet,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,clahe,lprnet,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,clahe_gamma,lprnet,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,zero_dce,lprnet,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,identity,lprnet,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,gamma,lprnet,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,clahe,lprnet,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,clahe_gamma,lprnet,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,zero_dce,lprnet,0,7,7
+IMG_1378.HEIC,car13,blur,heavy,40.8,identity,lprnet,0,6,7
+IMG_1379.HEIC,car13,blur,heavy,41.9,identity,lprnet,0,7,7
+IMG_1381.HEIC,car13,blur,heavy,43.5,identity,lprnet,0,6,7
+IMG_1382.HEIC,car13,blur,mild,43.2,identity,lprnet,0,5,7
+IMG_1384.HEIC,car14,ref,,33.9,identity,lprnet,0,5,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,identity,lprnet,0,7,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,gamma,lprnet,0,5,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,clahe,lprnet,0,7,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,clahe_gamma,lprnet,0,5,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,zero_dce,lprnet,0,5,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,identity,lprnet,0,7,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,gamma,lprnet,0,6,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,clahe,lprnet,0,7,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,clahe_gamma,lprnet,0,6,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,zero_dce,lprnet,0,6,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,identity,lprnet,0,7,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,gamma,lprnet,0,6,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,clahe,lprnet,0,6,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,clahe_gamma,lprnet,0,7,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,zero_dce,lprnet,0,6,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,identity,lprnet,0,7,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,gamma,lprnet,0,7,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,clahe,lprnet,0,8,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,clahe_gamma,lprnet,0,6,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,zero_dce,lprnet,0,6,7
+IMG_1389.HEIC,car14,blur,heavy,32.9,identity,lprnet,0,6,7
+IMG_1390.HEIC,car14,blur,heavy,33.0,identity,lprnet,0,6,7
+IMG_1391.HEIC,car14,blur,mild,34.0,identity,lprnet,0,4,7
+IMG_1392.HEIC,car15,ref,,28.1,identity,lprnet,0,5,7
+IMG_1393.HEIC,car15,blur,heavy,28.6,identity,lprnet,0,7,7
+IMG_1394.HEIC,car15,blur,heavy,28.2,identity,lprnet,0,7,7
+IMG_1395.HEIC,car15,blur,heavy,28.7,identity,lprnet,0,6,7
+IMG_1396.HEIC,car15,blur,mild,29.1,identity,lprnet,0,7,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,identity,lprnet,0,6,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,gamma,lprnet,0,6,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,clahe,lprnet,0,6,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,clahe_gamma,lprnet,0,6,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,zero_dce,lprnet,0,6,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,identity,lprnet,0,6,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,gamma,lprnet,0,6,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,clahe,lprnet,0,6,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,clahe_gamma,lprnet,0,6,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,zero_dce,lprnet,0,6,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,identity,lprnet,0,6,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,gamma,lprnet,0,7,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,clahe,lprnet,0,7,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,clahe_gamma,lprnet,0,6,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,zero_dce,lprnet,0,7,7
+IMG_1246.HEIC,car01,ref,,79.1,identity,rapidocr,1,0,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,identity,rapidocr,0,7,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,gamma,rapidocr,1,0,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,clahe,rapidocr,0,3,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,clahe_gamma,rapidocr,0,1,7
+IMG_1247.HEIC,car01,dark,very dark,0.7,zero_dce,rapidocr,1,0,7
+IMG_1248.HEIC,car01,dark,dark,5.0,identity,rapidocr,1,0,7
+IMG_1248.HEIC,car01,dark,dark,5.0,gamma,rapidocr,1,0,7
+IMG_1248.HEIC,car01,dark,dark,5.0,clahe,rapidocr,1,0,7
+IMG_1248.HEIC,car01,dark,dark,5.0,clahe_gamma,rapidocr,1,0,7
+IMG_1248.HEIC,car01,dark,dark,5.0,zero_dce,rapidocr,1,0,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,gamma,rapidocr,1,0,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,clahe,rapidocr,0,7,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,clahe_gamma,rapidocr,0,1,7
+IMG_1249.HEIC,car01,dark,very dark,0.2,zero_dce,rapidocr,0,12,7
+IMG_1250.HEIC,car01,ref,,55.3,identity,rapidocr,1,0,7
+IMG_1251.HEIC,car01,blur,heavy,60.1,identity,rapidocr,0,7,7
+IMG_1252.HEIC,car01,blur,heavy,59.4,identity,rapidocr,0,7,7
+IMG_1253.HEIC,car01,blur,mild,55.9,identity,rapidocr,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,identity,rapidocr,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,gamma,rapidocr,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe,rapidocr,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1254.HEIC,car01,darkblur,"very dark, heavy",0.2,zero_dce,rapidocr,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,identity,rapidocr,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,gamma,rapidocr,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe,rapidocr,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1255.HEIC,car01,darkblur,"very dark, heavy",0.2,zero_dce,rapidocr,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,identity,rapidocr,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,gamma,rapidocr,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe,rapidocr,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1256.HEIC,car01,darkblur,"very dark, heavy",0.2,zero_dce,rapidocr,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,identity,rapidocr,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,gamma,rapidocr,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,clahe,rapidocr,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,clahe_gamma,rapidocr,0,7,7
+IMG_1257.HEIC,car02,dark,very dark,0.4,zero_dce,rapidocr,0,7,7
+IMG_1258.HEIC,car02,dark,dark,1.4,identity,rapidocr,0,7,7
+IMG_1258.HEIC,car02,dark,dark,1.4,gamma,rapidocr,1,0,7
+IMG_1258.HEIC,car02,dark,dark,1.4,clahe,rapidocr,0,7,7
+IMG_1258.HEIC,car02,dark,dark,1.4,clahe_gamma,rapidocr,1,0,7
+IMG_1258.HEIC,car02,dark,dark,1.4,zero_dce,rapidocr,1,0,7
+IMG_1259.HEIC,car02,ref,,64.4,identity,rapidocr,1,0,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,identity,rapidocr,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,gamma,rapidocr,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,clahe,rapidocr,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1260.HEIC,car02,dark,very dark,0.1,zero_dce,rapidocr,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,gamma,rapidocr,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,clahe,rapidocr,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1261.HEIC,car02,dark,very dark,0.2,zero_dce,rapidocr,0,7,7
+IMG_1262.HEIC,car02,blur,heavy,53.6,identity,rapidocr,0,7,7
+IMG_1263.HEIC,car02,blur,mild,77.5,identity,rapidocr,0,7,7
+IMG_1264.HEIC,car02,blur,mild,77.3,identity,rapidocr,1,0,7
+IMG_1265.HEIC,car02,blur,mild,53.1,identity,rapidocr,1,0,7
+IMG_1266.HEIC,car02,blur,heavy,63.5,identity,rapidocr,0,7,7
+IMG_1267.HEIC,car02,blur,heavy,74.6,identity,rapidocr,0,7,7
+IMG_1270.HEIC,car02,blur,heavy,76.6,identity,rapidocr,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,identity,rapidocr,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,gamma,rapidocr,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,clahe,rapidocr,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,clahe_gamma,rapidocr,0,7,7
+IMG_1271.HEIC,car02,dark,very dark,0.6,zero_dce,rapidocr,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,identity,rapidocr,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,gamma,rapidocr,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,clahe,rapidocr,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,clahe_gamma,rapidocr,0,7,7
+IMG_1272.HEIC,car02,dark,very dark,0.5,zero_dce,rapidocr,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,identity,rapidocr,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,gamma,rapidocr,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,clahe,rapidocr,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,clahe_gamma,rapidocr,0,7,7
+IMG_1273.HEIC,car02,darkblur,"very dark, mild",0.9,zero_dce,rapidocr,0,7,7
+IMG_1277.HEIC,car04,ref,,69.4,identity,rapidocr,0,1,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,identity,rapidocr,0,7,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,gamma,rapidocr,0,7,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,clahe,rapidocr,0,7,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1278.HEIC,car04,dark,very dark,0.1,zero_dce,rapidocr,0,7,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,identity,rapidocr,0,7,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,gamma,rapidocr,0,3,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,clahe,rapidocr,0,11,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,clahe_gamma,rapidocr,0,3,7
+IMG_1279.HEIC,car04,dark,very dark,0.8,zero_dce,rapidocr,0,3,7
+IMG_1280.HEIC,car04,blur,mild,32.3,identity,rapidocr,0,6,7
+IMG_1281.HEIC,car04,blur,mild,36.4,identity,rapidocr,0,7,7
+IMG_1282.HEIC,car04,ref,,37.2,identity,rapidocr,0,1,7
+IMG_1283.HEIC,car04,blur,mild,45.5,identity,rapidocr,0,5,7
+IMG_1286.HEIC,car04,blur,heavy,44.2,identity,rapidocr,0,7,7
+IMG_1287.HEIC,car04,blur,heavy,42.7,identity,rapidocr,0,7,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,gamma,rapidocr,0,7,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,clahe,rapidocr,0,7,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1288.HEIC,car04,dark,very dark,0.2,zero_dce,rapidocr,0,7,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,identity,rapidocr,0,7,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,gamma,rapidocr,0,7,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,clahe,rapidocr,0,7,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1289.HEIC,car04,darkblur,"very dark, mild",0.2,zero_dce,rapidocr,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,identity,rapidocr,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,gamma,rapidocr,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,clahe,rapidocr,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1290.HEIC,car05,dark,very dark,0.1,zero_dce,rapidocr,0,7,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,identity,rapidocr,0,7,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,gamma,rapidocr,1,0,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,clahe,rapidocr,1,0,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,clahe_gamma,rapidocr,1,0,7
+IMG_1291.HEIC,car05,dark,very dark,0.6,zero_dce,rapidocr,1,0,7
+IMG_1292.HEIC,car05,ref,,53.0,identity,rapidocr,1,0,7
+IMG_1293.HEIC,car05,blur,mild,51.4,identity,rapidocr,0,2,7
+IMG_1294.HEIC,car05,blur,mild,52.6,identity,rapidocr,0,7,7
+IMG_1296.HEIC,car05,blur,heavy,43.7,identity,rapidocr,0,7,7
+IMG_1297.HEIC,car05,blur,heavy,45.6,identity,rapidocr,0,7,7
+IMG_1298.HEIC,car05,blur,mild,43.5,identity,rapidocr,0,1,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,identity,rapidocr,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,gamma,rapidocr,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,clahe,rapidocr,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1299.HEIC,car05,darkblur,"very dark, mild",0.2,zero_dce,rapidocr,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,identity,rapidocr,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,gamma,rapidocr,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,clahe,rapidocr,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1300.HEIC,car05,darkblur,"very dark, mild",0.1,zero_dce,rapidocr,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,identity,rapidocr,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,gamma,rapidocr,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,clahe,rapidocr,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,clahe_gamma,rapidocr,0,7,7
+IMG_1301.HEIC,car06,dark,very dark,0.0,zero_dce,rapidocr,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,gamma,rapidocr,1,0,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,clahe,rapidocr,0,7,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,clahe_gamma,rapidocr,0,1,7
+IMG_1302.HEIC,car06,dark,very dark,0.2,zero_dce,rapidocr,0,1,7
+IMG_1303.HEIC,car06,ref,,23.7,identity,rapidocr,1,0,7
+IMG_1305.HEIC,car06,blur,mild,26.3,identity,rapidocr,0,7,7
+IMG_1306.HEIC,car06,blur,mild,25.9,identity,rapidocr,0,2,7
+IMG_1307.HEIC,car06,blur,mild,26.4,identity,rapidocr,1,0,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,identity,rapidocr,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,gamma,rapidocr,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,clahe,rapidocr,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,clahe_gamma,rapidocr,0,7,7
+IMG_1310.HEIC,car06,darkblur,"very dark, heavy",0.4,zero_dce,rapidocr,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,identity,rapidocr,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,gamma,rapidocr,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,clahe,rapidocr,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,clahe_gamma,rapidocr,0,7,7
+IMG_1311.HEIC,car06,darkblur,"very dark, mild",0.4,zero_dce,rapidocr,0,7,7
+IMG_1312.HEIC,car07,ref,,27.6,identity,rapidocr,0,3,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,identity,rapidocr,0,7,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,gamma,rapidocr,1,0,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,clahe,rapidocr,0,3,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,clahe_gamma,rapidocr,1,0,7
+IMG_1313.HEIC,car07,dark,very dark,0.6,zero_dce,rapidocr,1,0,7
+IMG_1314.HEIC,car07,dark,dark,1.0,identity,rapidocr,0,2,7
+IMG_1314.HEIC,car07,dark,dark,1.0,gamma,rapidocr,0,2,7
+IMG_1314.HEIC,car07,dark,dark,1.0,clahe,rapidocr,1,0,7
+IMG_1314.HEIC,car07,dark,dark,1.0,clahe_gamma,rapidocr,0,16,7
+IMG_1314.HEIC,car07,dark,dark,1.0,zero_dce,rapidocr,0,16,7
+IMG_1316.HEIC,car07,blur,mild,29.9,identity,rapidocr,0,7,7
+IMG_1318.HEIC,car07,blur,heavy,28.0,identity,rapidocr,0,7,7
+IMG_1319.HEIC,car07,blur,mild,28.5,identity,rapidocr,0,7,7
+IMG_1320.HEIC,car07,blur,mild,28.5,identity,rapidocr,0,7,7
+IMG_1321.HEIC,car07,blur,heavy,25.9,identity,rapidocr,0,7,7
+IMG_1323.HEIC,car07,blur,mild,26.3,identity,rapidocr,0,1,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,identity,rapidocr,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,gamma,rapidocr,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,clahe,rapidocr,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,clahe_gamma,rapidocr,0,7,7
+IMG_1324.HEIC,car07,darkblur,"dark, heavy",1.5,zero_dce,rapidocr,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,identity,rapidocr,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,gamma,rapidocr,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,clahe,rapidocr,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,clahe_gamma,rapidocr,0,7,7
+IMG_1325.HEIC,car07,darkblur,"dark, heavy",1.6,zero_dce,rapidocr,0,7,7
+IMG_1326.HEIC,car08,ref,,29.2,identity,rapidocr,1,0,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,identity,rapidocr,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,gamma,rapidocr,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,clahe,rapidocr,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,clahe_gamma,rapidocr,0,7,7
+IMG_1327.HEIC,car08,dark,very dark,0.4,zero_dce,rapidocr,0,7,7
+IMG_1328.HEIC,car08,dark,dark,1.0,identity,rapidocr,0,7,7
+IMG_1328.HEIC,car08,dark,dark,1.0,gamma,rapidocr,1,0,7
+IMG_1328.HEIC,car08,dark,dark,1.0,clahe,rapidocr,0,1,7
+IMG_1328.HEIC,car08,dark,dark,1.0,clahe_gamma,rapidocr,1,0,7
+IMG_1328.HEIC,car08,dark,dark,1.0,zero_dce,rapidocr,1,0,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,gamma,rapidocr,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,clahe,rapidocr,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1329.HEIC,car08,dark,very dark,0.2,zero_dce,rapidocr,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,identity,rapidocr,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,gamma,rapidocr,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,clahe,rapidocr,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,clahe_gamma,rapidocr,0,7,7
+IMG_1330.HEIC,car08,darkblur,"very dark, mild",0.8,zero_dce,rapidocr,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,identity,rapidocr,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,gamma,rapidocr,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,clahe,rapidocr,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,clahe_gamma,rapidocr,0,7,7
+IMG_1331.HEIC,car08,darkblur,"very dark, mild",0.9,zero_dce,rapidocr,0,7,7
+IMG_1332.HEIC,car08,blur,heavy,27.3,identity,rapidocr,0,7,7
+IMG_1334.HEIC,car08,blur,heavy,30.2,identity,rapidocr,0,7,7
+IMG_1335.HEIC,car08,blur,mild,32.5,identity,rapidocr,0,7,7
+IMG_1336.HEIC,car09,ref,,41.9,identity,rapidocr,1,0,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,identity,rapidocr,0,7,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,gamma,rapidocr,0,1,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,clahe,rapidocr,0,2,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,clahe_gamma,rapidocr,0,2,7
+IMG_1337.HEIC,car09,dark,very dark,0.6,zero_dce,rapidocr,0,1,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,gamma,rapidocr,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,clahe,rapidocr,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,clahe_gamma,rapidocr,0,7,7
+IMG_1338.HEIC,car09,dark,very dark,0.2,zero_dce,rapidocr,0,7,7
+IMG_1339.HEIC,car09,blur,heavy,39.4,identity,rapidocr,0,7,7
+IMG_1340.HEIC,car09,blur,mild,39.0,identity,rapidocr,0,7,7
+IMG_1341.HEIC,car09,blur,mild,40.1,identity,rapidocr,1,0,7
+IMG_1344.HEIC,car09,blur,heavy,38.8,identity,rapidocr,0,7,7
+IMG_1346.HEIC,car10,ref,,30.7,identity,rapidocr,0,6,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,identity,rapidocr,0,7,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,gamma,rapidocr,0,3,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,clahe,rapidocr,0,7,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,clahe_gamma,rapidocr,0,2,7
+IMG_1347.HEIC,car10,dark,very dark,0.4,zero_dce,rapidocr,0,2,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,identity,rapidocr,0,7,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,gamma,rapidocr,0,5,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,clahe,rapidocr,0,13,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1348.HEIC,car10,dark,very dark,0.1,zero_dce,rapidocr,0,7,7
+IMG_1349.HEIC,car10,blur,heavy,33.1,identity,rapidocr,0,7,7
+IMG_1350.HEIC,car10,blur,heavy,35.0,identity,rapidocr,0,7,7
+IMG_1351.HEIC,car10,blur,mild,34.5,identity,rapidocr,1,0,7
+IMG_1352.HEIC,car10,blur,mild,34.9,identity,rapidocr,0,6,7
+IMG_1353.HEIC,car10,blur,heavy,35.9,identity,rapidocr,0,7,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,identity,rapidocr,0,1,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,gamma,rapidocr,0,1,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,clahe,rapidocr,1,0,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,clahe_gamma,rapidocr,1,0,7
+IMG_1355.HEIC,car10,darkblur,"very dark, mild",0.7,zero_dce,rapidocr,0,1,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,identity,rapidocr,0,7,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,gamma,rapidocr,0,1,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,clahe,rapidocr,0,2,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,clahe_gamma,rapidocr,0,2,7
+IMG_1356.HEIC,car10,darkblur,"very dark, mild",0.3,zero_dce,rapidocr,0,1,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,identity,rapidocr,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,gamma,rapidocr,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,clahe,rapidocr,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,clahe_gamma,rapidocr,0,7,7
+IMG_1357.HEIC,car10,darkblur,"very dark, heavy",0.3,zero_dce,rapidocr,0,7,7
+IMG_1359.HEIC,car11,ref,,31.8,identity,rapidocr,1,0,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,identity,rapidocr,0,7,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,gamma,rapidocr,1,0,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,clahe,rapidocr,0,1,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,clahe_gamma,rapidocr,1,0,7
+IMG_1360.HEIC,car11,dark,very dark,0.5,zero_dce,rapidocr,1,0,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,identity,rapidocr,0,7,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,gamma,rapidocr,1,0,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,clahe,rapidocr,0,6,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,clahe_gamma,rapidocr,1,0,7
+IMG_1361.HEIC,car11,dark,very dark,0.4,zero_dce,rapidocr,1,0,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,identity,rapidocr,0,7,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,gamma,rapidocr,1,0,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,clahe,rapidocr,1,0,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,clahe_gamma,rapidocr,0,1,7
+IMG_1362.HEIC,car11,dark,very dark,0.6,zero_dce,rapidocr,0,1,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,identity,rapidocr,0,7,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,gamma,rapidocr,1,0,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,clahe,rapidocr,1,0,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,clahe_gamma,rapidocr,1,0,7
+IMG_1363.HEIC,car11,darkblur,"very dark, mild",0.6,zero_dce,rapidocr,1,0,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,identity,rapidocr,0,7,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,gamma,rapidocr,0,7,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,clahe,rapidocr,0,7,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,clahe_gamma,rapidocr,0,7,7
+IMG_1364.HEIC,car11,darkblur,"very dark, mild",0.6,zero_dce,rapidocr,0,7,7
+IMG_1365.HEIC,car11,blur,mild,32.4,identity,rapidocr,0,1,7
+IMG_1368.HEIC,car11,blur,heavy,35.1,identity,rapidocr,0,7,7
+IMG_1369.HEIC,car11,blur,heavy,33.5,identity,rapidocr,0,7,7
+IMG_1370.HEIC,car11,blur,heavy,33.4,identity,rapidocr,0,7,7
+IMG_1371.HEIC,car12,ref,,45.2,identity,rapidocr,1,0,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,identity,rapidocr,0,12,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,gamma,rapidocr,0,1,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,clahe,rapidocr,0,1,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,clahe_gamma,rapidocr,1,0,7
+IMG_1372.HEIC,car12,dark,very dark,0.9,zero_dce,rapidocr,1,0,7
+IMG_1373.HEIC,car13,ref,,46.6,identity,rapidocr,1,0,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,identity,rapidocr,0,7,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,gamma,rapidocr,1,0,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,clahe,rapidocr,0,5,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,clahe_gamma,rapidocr,0,3,7
+IMG_1374.HEIC,car13,dark,very dark,0.2,zero_dce,rapidocr,1,0,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,identity,rapidocr,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,gamma,rapidocr,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,clahe,rapidocr,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1375.HEIC,car13,dark,very dark,0.1,zero_dce,rapidocr,0,2,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,identity,rapidocr,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,gamma,rapidocr,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,clahe,rapidocr,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1376.HEIC,car13,darkblur,"very dark, mild",0.1,zero_dce,rapidocr,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,identity,rapidocr,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,gamma,rapidocr,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,clahe,rapidocr,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1377.HEIC,car13,darkblur,"very dark, heavy",0.1,zero_dce,rapidocr,0,7,7
+IMG_1378.HEIC,car13,blur,heavy,40.8,identity,rapidocr,0,7,7
+IMG_1379.HEIC,car13,blur,heavy,41.9,identity,rapidocr,0,3,7
+IMG_1381.HEIC,car13,blur,heavy,43.5,identity,rapidocr,0,7,7
+IMG_1382.HEIC,car13,blur,mild,43.2,identity,rapidocr,1,0,7
+IMG_1384.HEIC,car14,ref,,33.9,identity,rapidocr,0,1,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,identity,rapidocr,0,2,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,gamma,rapidocr,1,0,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,clahe,rapidocr,0,1,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,clahe_gamma,rapidocr,1,0,7
+IMG_1385.HEIC,car14,dark,very dark,0.2,zero_dce,rapidocr,1,0,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,identity,rapidocr,0,7,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,gamma,rapidocr,1,0,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,clahe,rapidocr,0,7,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,clahe_gamma,rapidocr,0,1,7
+IMG_1386.HEIC,car14,dark,very dark,0.0,zero_dce,rapidocr,1,0,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,identity,rapidocr,0,7,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,gamma,rapidocr,1,0,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,clahe,rapidocr,0,1,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,clahe_gamma,rapidocr,1,0,7
+IMG_1387.HEIC,car14,darkblur,"very dark, mild",0.2,zero_dce,rapidocr,1,0,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,identity,rapidocr,0,7,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,gamma,rapidocr,0,1,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,clahe,rapidocr,0,1,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,clahe_gamma,rapidocr,0,1,7
+IMG_1388.HEIC,car14,darkblur,"very dark, heavy",0.2,zero_dce,rapidocr,0,1,7
+IMG_1389.HEIC,car14,blur,heavy,32.9,identity,rapidocr,0,7,7
+IMG_1390.HEIC,car14,blur,heavy,33.0,identity,rapidocr,0,1,7
+IMG_1391.HEIC,car14,blur,mild,34.0,identity,rapidocr,0,1,7
+IMG_1392.HEIC,car15,ref,,28.1,identity,rapidocr,1,0,7
+IMG_1393.HEIC,car15,blur,heavy,28.6,identity,rapidocr,0,7,7
+IMG_1394.HEIC,car15,blur,heavy,28.2,identity,rapidocr,0,7,7
+IMG_1395.HEIC,car15,blur,heavy,28.7,identity,rapidocr,0,7,7
+IMG_1396.HEIC,car15,blur,mild,29.1,identity,rapidocr,0,5,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,identity,rapidocr,0,7,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,gamma,rapidocr,0,7,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,clahe,rapidocr,0,7,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,clahe_gamma,rapidocr,0,7,7
+IMG_1398.HEIC,car15,dark,very dark,0.1,zero_dce,rapidocr,0,7,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,identity,rapidocr,0,7,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,gamma,rapidocr,0,7,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,clahe,rapidocr,0,7,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,clahe_gamma,rapidocr,0,7,7
+IMG_1399.HEIC,car15,dark,very dark,0.0,zero_dce,rapidocr,0,7,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,identity,rapidocr,0,7,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,gamma,rapidocr,1,0,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,clahe,rapidocr,0,7,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,clahe_gamma,rapidocr,0,1,7
+IMG_1400.HEIC,car15,dark,very dark,0.3,zero_dce,rapidocr,1,0,7

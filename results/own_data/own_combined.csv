@@ -1,0 +1,243 @@
+original,car,level,box_quality,mean_luma,pipeline,confidence,exact,edit_errors,gt_len
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,identity,0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma),0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma)->gan,0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,gan->E(gamma),0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma)->wiener,0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,wiener->E(gamma),0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,E(zdce),0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,E(zdce)->gan,0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,gan->E(zdce),0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,wiener only,0.0,0,7,7
+IMG_1254.HEIC,car01,"very dark, heavy",estimated,0.2,gan only,0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,identity,0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma),0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma)->gan,0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,gan->E(gamma),0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma)->wiener,0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,wiener->E(gamma),0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,E(zdce),0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,E(zdce)->gan,0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,gan->E(zdce),0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,wiener only,0.0,0,7,7
+IMG_1255.HEIC,car01,"very dark, heavy",estimated,0.2,gan only,0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,identity,0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma),0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma)->gan,0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,gan->E(gamma),0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,E(gamma)->wiener,0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,wiener->E(gamma),0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,E(zdce),0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,E(zdce)->gan,0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,gan->E(zdce),0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,wiener only,0.0,0,7,7
+IMG_1256.HEIC,car01,"very dark, heavy",estimated,0.2,gan only,0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,identity,0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,E(gamma),0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,E(gamma)->gan,0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,gan->E(gamma),0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,E(gamma)->wiener,0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,wiener->E(gamma),0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,E(zdce),0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,E(zdce)->gan,0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,gan->E(zdce),0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,wiener only,0.0,0,7,7
+IMG_1273.HEIC,car02,"very dark, mild",estimated,0.9,gan only,0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,identity,0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,E(gamma),0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,E(gamma)->gan,0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,gan->E(gamma),0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,E(gamma)->wiener,0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,wiener->E(gamma),0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,E(zdce),0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,E(zdce)->gan,0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,gan->E(zdce),0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,wiener only,0.0,0,7,7
+IMG_1289.HEIC,car04,"very dark, mild",estimated,0.2,gan only,0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,identity,0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,E(gamma),0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,E(gamma)->gan,0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,gan->E(gamma),0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,E(gamma)->wiener,0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,wiener->E(gamma),0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,E(zdce),0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,E(zdce)->gan,0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,gan->E(zdce),0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,wiener only,0.0,0,7,7
+IMG_1299.HEIC,car05,"very dark, mild",estimated,0.2,gan only,0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,identity,0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,E(gamma),0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,E(gamma)->gan,0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,gan->E(gamma),0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,E(gamma)->wiener,0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,wiener->E(gamma),0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,E(zdce),0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,E(zdce)->gan,0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,gan->E(zdce),0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,wiener only,0.0,0,7,7
+IMG_1300.HEIC,car05,"very dark, mild",estimated,0.1,gan only,0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,identity,0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,E(gamma),0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,E(gamma)->gan,0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,gan->E(gamma),0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,E(gamma)->wiener,0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,wiener->E(gamma),0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,E(zdce),0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,E(zdce)->gan,0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,gan->E(zdce),0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,wiener only,0.0,0,7,7
+IMG_1310.HEIC,car06,"very dark, heavy",estimated,0.4,gan only,0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,identity,0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,E(gamma),0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,E(gamma)->gan,0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,gan->E(gamma),0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,E(gamma)->wiener,0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,wiener->E(gamma),0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,E(zdce),0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,E(zdce)->gan,0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,gan->E(zdce),0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,wiener only,0.0,0,7,7
+IMG_1311.HEIC,car06,"very dark, mild",estimated,0.4,gan only,0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,identity,0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,E(gamma),0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,E(gamma)->gan,0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,gan->E(gamma),0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,E(gamma)->wiener,0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,wiener->E(gamma),0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,E(zdce),0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,E(zdce)->gan,0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,gan->E(zdce),0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,wiener only,0.0,0,7,7
+IMG_1324.HEIC,car07,"dark, heavy",estimated,1.5,gan only,0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,identity,0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,E(gamma),0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,E(gamma)->gan,0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,gan->E(gamma),0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,E(gamma)->wiener,0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,wiener->E(gamma),0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,E(zdce),0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,E(zdce)->gan,0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,gan->E(zdce),0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,wiener only,0.0,0,7,7
+IMG_1325.HEIC,car07,"dark, heavy",estimated,1.6,gan only,0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,identity,0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,E(gamma),0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,E(gamma)->gan,0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,gan->E(gamma),0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,E(gamma)->wiener,0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,wiener->E(gamma),0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,E(zdce),0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,E(zdce)->gan,0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,gan->E(zdce),0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,wiener only,0.0,0,7,7
+IMG_1330.HEIC,car08,"very dark, mild",estimated,0.8,gan only,0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,identity,0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,E(gamma),0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,E(gamma)->gan,0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,gan->E(gamma),0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,E(gamma)->wiener,0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,wiener->E(gamma),0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,E(zdce),0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,E(zdce)->gan,0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,gan->E(zdce),0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,wiener only,0.0,0,7,7
+IMG_1331.HEIC,car08,"very dark, mild",estimated,0.9,gan only,0.0,0,7,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,identity,0.782,0,2,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,E(gamma),0.745,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,E(gamma)->gan,0.704,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,gan->E(gamma),0.702,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,E(gamma)->wiener,0.745,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,wiener->E(gamma),0.745,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,E(zdce),0.641,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,E(zdce)->gan,0.714,1,0,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,gan->E(zdce),0.718,0,1,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,wiener only,0.782,0,2,7
+IMG_1355.HEIC,car10,"very dark, mild",verified,0.7,gan only,0.763,0,2,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,identity,0.0,0,7,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,E(gamma),0.547,0,2,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,E(gamma)->gan,0.505,0,3,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,gan->E(gamma),0.544,0,3,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,E(gamma)->wiener,0.547,0,2,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,wiener->E(gamma),0.547,0,2,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,E(zdce),0.661,0,1,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,E(zdce)->gan,0.683,0,1,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,gan->E(zdce),0.541,0,2,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,wiener only,0.0,0,7,7
+IMG_1356.HEIC,car10,"very dark, mild",verified,0.3,gan only,0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,identity,0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,E(gamma),0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,E(gamma)->gan,0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,gan->E(gamma),0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,E(gamma)->wiener,0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,wiener->E(gamma),0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,E(zdce),0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,E(zdce)->gan,0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,gan->E(zdce),0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,wiener only,0.0,0,7,7
+IMG_1357.HEIC,car10,"very dark, heavy",estimated,0.3,gan only,0.0,0,7,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,identity,0.0,0,7,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,E(gamma),0.793,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,E(gamma)->gan,0.857,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,gan->E(gamma),0.78,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,E(gamma)->wiener,0.793,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,wiener->E(gamma),0.793,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,E(zdce),0.725,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,E(zdce)->gan,0.709,1,0,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,gan->E(zdce),0.777,0,1,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,wiener only,0.0,0,7,7
+IMG_1363.HEIC,car11,"very dark, mild",verified,0.6,gan only,0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,identity,0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,E(gamma),0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,E(gamma)->gan,0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,gan->E(gamma),0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,E(gamma)->wiener,0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,wiener->E(gamma),0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,E(zdce),0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,E(zdce)->gan,0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,gan->E(zdce),0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,wiener only,0.0,0,7,7
+IMG_1364.HEIC,car11,"very dark, mild",estimated,0.6,gan only,0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,identity,0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,E(gamma),0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,E(gamma)->gan,0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,gan->E(gamma),0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,E(gamma)->wiener,0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,wiener->E(gamma),0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,E(zdce),0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,E(zdce)->gan,0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,gan->E(zdce),0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,wiener only,0.0,0,7,7
+IMG_1376.HEIC,car13,"very dark, mild",estimated,0.1,gan only,0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,identity,0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,E(gamma),0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,E(gamma)->gan,0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,gan->E(gamma),0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,E(gamma)->wiener,0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,wiener->E(gamma),0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,E(zdce),0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,E(zdce)->gan,0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,gan->E(zdce),0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,wiener only,0.0,0,7,7
+IMG_1377.HEIC,car13,"very dark, heavy",estimated,0.1,gan only,0.0,0,7,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,identity,0.0,0,7,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,E(gamma),0.782,1,0,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,E(gamma)->gan,0.698,0,1,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,gan->E(gamma),0.711,0,1,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,E(gamma)->wiener,0.782,1,0,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,wiener->E(gamma),0.782,1,0,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,E(zdce),0.69,1,0,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,E(zdce)->gan,0.746,1,0,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,gan->E(zdce),0.668,0,1,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,wiener only,0.0,0,7,7
+IMG_1387.HEIC,car14,"very dark, mild",verified,0.2,gan only,0.0,0,7,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,identity,0.0,0,7,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,E(gamma),0.7,0,1,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,E(gamma)->gan,0.692,0,2,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,gan->E(gamma),0.712,0,2,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,E(gamma)->wiener,0.7,0,1,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,wiener->E(gamma),0.7,0,1,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,E(zdce),0.732,0,1,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,E(zdce)->gan,0.711,0,1,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,gan->E(zdce),0.682,0,3,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,wiener only,0.0,0,7,7
+IMG_1388.HEIC,car14,"very dark, heavy",verified,0.2,gan only,0.0,0,7,7
