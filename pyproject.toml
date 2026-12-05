@@ -1,0 +1,27 @@
+[project]
+name = "ece253-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SkyLiNing823", email = "84125881+SkyLiNing823@users.noreply.github.com" }
+]
+requires-python = ">=3.10.6"
+dependencies = [
+    "imutils>=0.5.4",
+    "matplotlib>=3.10.9",
+    "numpy>=2.2.6",
+    "opencv-python>=5.0.0.93",
+    "pandas>=2.3.3",
+    "pillow>=12.3.0",
+    "scikit-image>=0.25.2",
+    "torch>=2.14.1",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+ece253-project = "ece253_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
