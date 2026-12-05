@@ -1,0 +1,131 @@
+car,plate_verified,model,scene,condition,level,original,new_path,time,exposure_s,iso,mean_luma,gx_gy,lap_var,note,masked_file
+car01,yes,Ford Escape,garage,ref,,IMG_1246.HEIC,car01/ref_IMG_1246.HEIC,2026:11:24 21:07:48,0.0476,1250,79.1,0.6,685.9,,IMG_1246.jpg
+car01,yes,Ford Escape,garage,dark,very dark,IMG_1247.HEIC,car01/dark_IMG_1247.HEIC,2026:11:24 21:08:17,0.0167,400,0.7,0.74,14.3,,IMG_1247.jpg
+car01,yes,Ford Escape,garage,dark,dark,IMG_1248.HEIC,car01/dark_IMG_1248.HEIC,2026:11:24 21:08:30,0.0238,500,5.0,0.66,49.0,,IMG_1248.jpg
+car01,yes,Ford Escape,garage,dark,very dark,IMG_1249.HEIC,car01/dark_IMG_1249.HEIC,2026:11:24 21:09:38,0.0167,250,0.2,0.65,7.9,,IMG_1249.jpg
+car01,yes,Ford Escape,garage,ref,,IMG_1250.HEIC,car01/ref_IMG_1250.HEIC,2026:11:24 21:09:57,0.05,1000,55.3,0.51,342.0,,IMG_1250.jpg
+car01,yes,Ford Escape,garage,blur,heavy,IMG_1251.HEIC,car01/blur_IMG_1251.HEIC,2026:11:24 21:10:00,0.05,1000,60.1,0.07,145.1,,IMG_1251.jpg
+car01,yes,Ford Escape,garage,blur,heavy,IMG_1252.HEIC,car01/blur_IMG_1252.HEIC,2026:11:24 21:10:02,0.05,1000,59.4,0.05,127.8,,IMG_1252.jpg
+car01,yes,Ford Escape,garage,blur,mild,IMG_1253.HEIC,car01/blur_IMG_1253.HEIC,2026:11:24 21:10:03,0.05,1000,55.9,0.25,89.0,,IMG_1253.jpg
+car01,yes,Ford Escape,garage,darkblur,"very dark, heavy",IMG_1254.HEIC,car01/darkblur_IMG_1254.HEIC,2026:11:24 21:10:25,0.0167,250,0.2,0.12,3.5,,IMG_1254.jpg
+car01,yes,Ford Escape,garage,darkblur,"very dark, heavy",IMG_1255.HEIC,car01/darkblur_IMG_1255.HEIC,2026:11:24 21:10:28,0.0167,250,0.2,0.09,4.1,,IMG_1255.jpg
+car01,yes,Ford Escape,garage,darkblur,"very dark, heavy",IMG_1256.HEIC,car01/darkblur_IMG_1256.HEIC,2026:11:24 21:10:32,0.0167,250,0.2,0.06,5.4,,IMG_1256.jpg
+car02,yes,Toyota Avalon,garage,dark,very dark,IMG_1257.HEIC,car02/dark_IMG_1257.HEIC,2026:11:24 21:11:16,0.0167,160,0.4,0.4,9.2,,IMG_1257.jpg
+car02,yes,Toyota Avalon,garage,dark,dark,IMG_1258.HEIC,car02/dark_IMG_1258.HEIC,2026:11:24 21:11:27,0.0167,320,1.4,0.33,11.5,,IMG_1258.jpg
+car02,yes,Toyota Avalon,garage,ref,,IMG_1259.HEIC,car02/ref_IMG_1259.HEIC,2026:11:24 21:11:32,0.0417,1000,64.4,0.53,593.0,,IMG_1259.jpg
+car02,yes,Toyota Avalon,garage,dark,very dark,IMG_1260.HEIC,car02/dark_IMG_1260.HEIC,2026:11:24 21:11:37,0.0167,100,0.1,0.34,3.7,,IMG_1260.jpg
+car02,yes,Toyota Avalon,garage,dark,very dark,IMG_1261.HEIC,car02/dark_IMG_1261.HEIC,2026:11:24 21:11:46,0.0167,125,0.2,0.35,2.6,,IMG_1261.jpg
+car02,yes,Toyota Avalon,garage,blur,heavy,IMG_1262.HEIC,car02/blur_IMG_1262.HEIC,2026:11:24 21:11:52,0.0333,1000,53.6,0.06,37.6,,IMG_1262.jpg
+car02,yes,Toyota Avalon,garage,blur,mild,IMG_1263.HEIC,car02/blur_IMG_1263.HEIC,2026:11:24 21:11:55,0.0588,1000,77.5,0.31,43.9,,IMG_1263.jpg
+car02,yes,Toyota Avalon,garage,blur,mild,IMG_1264.HEIC,car02/blur_IMG_1264.HEIC,2026:11:24 21:11:58,0.05,1000,77.3,0.43,58.9,blur barely visible,IMG_1264.jpg
+car02,yes,Toyota Avalon,garage,blur,mild,IMG_1265.HEIC,car02/blur_IMG_1265.HEIC,2026:11:24 21:12:22,0.037,1000,53.1,0.35,43.1,,IMG_1265.jpg
+car02,yes,Toyota Avalon,garage,blur,heavy,IMG_1266.HEIC,car02/blur_IMG_1266.HEIC,2026:11:24 21:12:25,0.0588,1000,63.5,0.05,53.3,,IMG_1266.jpg
+car02,yes,Toyota Avalon,garage,blur,heavy,IMG_1267.HEIC,car02/blur_IMG_1267.HEIC,2026:11:24 21:12:27,0.0435,1000,74.6,0.07,47.5,,IMG_1267.jpg
+car02,yes,Toyota Avalon,garage,blur,heavy,IMG_1270.HEIC,car02/blur_IMG_1270.HEIC,2026:11:24 21:12:37,0.0455,1000,76.6,0.04,57.3,,IMG_1270.jpg
+car02,yes,Toyota Avalon,garage,dark,very dark,IMG_1271.HEIC,car02/dark_IMG_1271.HEIC,2026:11:24 21:13:20,0.0167,200,0.6,0.47,7.0,,IMG_1271.jpg
+car02,yes,Toyota Avalon,garage,dark,very dark,IMG_1272.HEIC,car02/dark_IMG_1272.HEIC,2026:11:24 21:13:21,0.0167,200,0.5,0.33,5.8,,IMG_1272.jpg
+car02,yes,Toyota Avalon,garage,darkblur,"very dark, mild",IMG_1273.HEIC,car02/darkblur_IMG_1273.HEIC,2026:11:24 21:13:23,0.0167,200,0.9,0.25,8.7,,IMG_1273.jpg
+car04,yes,Nissan Rogue,open lot,ref,,IMG_1277.HEIC,car04/ref_IMG_1277.HEIC,2026:11:24 21:18:59,0.0909,640,69.4,0.44,1122.2,,IMG_1277.jpg
+car04,yes,Nissan Rogue,open lot,dark,very dark,IMG_1278.HEIC,car04/dark_IMG_1278.HEIC,2026:11:24 21:19:08,0.0167,320,0.1,0.64,3.8,,IMG_1278.jpg
+car04,yes,Nissan Rogue,open lot,dark,very dark,IMG_1279.HEIC,car04/dark_IMG_1279.HEIC,2026:11:24 21:19:16,0.025,400,0.8,0.51,9.6,,IMG_1279.jpg
+car04,yes,Nissan Rogue,open lot,blur,mild,IMG_1280.HEIC,car04/blur_IMG_1280.HEIC,2026:11:24 21:19:21,0.05,1000,32.3,0.28,65.4,"mild blur, could serve as reference",IMG_1280.jpg
+car04,yes,Nissan Rogue,open lot,blur,mild,IMG_1281.HEIC,car04/blur_IMG_1281.HEIC,2026:11:24 21:19:23,0.0667,1000,36.4,0.17,66.8,,IMG_1281.jpg
+car04,yes,Nissan Rogue,open lot,ref,,IMG_1282.HEIC,car04/ref_IMG_1282.HEIC,2026:11:24 21:19:25,0.0667,1000,37.2,0.46,46.1,,IMG_1282.jpg
+car04,yes,Nissan Rogue,open lot,blur,mild,IMG_1283.HEIC,car04/blur_IMG_1283.HEIC,2026:11:24 21:19:39,0.0667,1250,45.5,0.23,48.7,,IMG_1283.jpg
+car04,yes,Nissan Rogue,open lot,blur,heavy,IMG_1286.HEIC,car04/blur_IMG_1286.HEIC,2026:11:24 21:20:34,0.0667,1250,44.2,0.07,45.8,,IMG_1286.jpg
+car04,yes,Nissan Rogue,open lot,blur,heavy,IMG_1287.HEIC,car04/blur_IMG_1287.HEIC,2026:11:24 21:20:38,0.0667,1250,42.7,0.1,81.4,,IMG_1287.jpg
+car04,yes,Nissan Rogue,open lot,dark,very dark,IMG_1288.HEIC,car04/dark_IMG_1288.HEIC,2026:11:24 21:20:49,0.0167,320,0.2,0.7,2.0,,IMG_1288.jpg
+car04,yes,Nissan Rogue,open lot,darkblur,"very dark, mild",IMG_1289.HEIC,car04/darkblur_IMG_1289.HEIC,2026:11:24 21:20:52,0.0167,320,0.2,0.19,3.0,,IMG_1289.jpg
+car05,yes,Toyota Highlander,street,dark,very dark,IMG_1290.HEIC,car05/dark_IMG_1290.HEIC,2026:11:24 21:21:54,0.0167,320,0.1,1.07,5.5,,IMG_1290.jpg
+car05,yes,Toyota Highlander,street,dark,very dark,IMG_1291.HEIC,car05/dark_IMG_1291.HEIC,2026:11:24 21:22:03,0.025,400,0.6,1.11,10.7,,IMG_1291.jpg
+car05,yes,Toyota Highlander,street,ref,,IMG_1292.HEIC,car05/ref_IMG_1292.HEIC,2026:11:24 21:22:08,0.0667,1250,53.0,0.5,341.0,,IMG_1292.jpg
+car05,yes,Toyota Highlander,street,blur,mild,IMG_1293.HEIC,car05/blur_IMG_1293.HEIC,2026:11:24 21:22:14,0.0667,1250,51.4,0.34,69.2,,IMG_1293.jpg
+car05,yes,Toyota Highlander,street,blur,mild,IMG_1294.HEIC,car05/blur_IMG_1294.HEIC,2026:11:24 21:22:15,0.0667,1250,52.6,0.15,137.5,,IMG_1294.jpg
+car05,yes,Toyota Highlander,street,blur,heavy,IMG_1296.HEIC,car05/blur_IMG_1296.HEIC,2026:11:24 21:22:44,0.0667,1250,43.7,0.05,161.3,,IMG_1296.jpg
+car05,yes,Toyota Highlander,street,blur,heavy,IMG_1297.HEIC,car05/blur_IMG_1297.HEIC,2026:11:24 21:22:46,0.0667,1250,45.6,0.08,187.0,,IMG_1297.jpg
+car05,yes,Toyota Highlander,street,blur,mild,IMG_1298.HEIC,car05/blur_IMG_1298.HEIC,2026:11:24 21:22:47,0.0667,1250,43.5,0.17,139.8,,IMG_1298.jpg
+car05,yes,Toyota Highlander,street,darkblur,"very dark, mild",IMG_1299.HEIC,car05/darkblur_IMG_1299.HEIC,2026:11:24 21:23:10,0.0167,320,0.2,0.29,16.4,,IMG_1299.jpg
+car05,yes,Toyota Highlander,street,darkblur,"very dark, mild",IMG_1300.HEIC,car05/darkblur_IMG_1300.HEIC,2026:11:24 21:23:13,0.0167,320,0.1,1.38,5.4,very dark; blur judged visually,IMG_1300.jpg
+car06,yes,Mazda5,open lot,dark,very dark,IMG_1301.HEIC,car06/dark_IMG_1301.HEIC,2026:11:24 21:28:34,0.0189,500,0.0,1.73,1.6,,IMG_1301.jpg
+car06,yes,Mazda5,open lot,dark,very dark,IMG_1302.HEIC,car06/dark_IMG_1302.HEIC,2026:11:24 21:28:42,0.0333,640,0.2,1.0,3.5,,IMG_1302.jpg
+car06,yes,Mazda5,open lot,ref,,IMG_1303.HEIC,car06/ref_IMG_1303.HEIC,2026:11:24 21:28:47,0.0667,2500,23.7,0.95,118.1,,IMG_1303.jpg
+car06,yes,Mazda5,open lot,blur,mild,IMG_1305.HEIC,car06/blur_IMG_1305.HEIC,2026:11:24 21:28:52,0.0667,3200,26.3,0.39,42.8,,IMG_1305.jpg
+car06,yes,Mazda5,open lot,blur,mild,IMG_1306.HEIC,car06/blur_IMG_1306.HEIC,2026:11:24 21:28:53,0.0667,3200,25.9,0.68,42.9,,IMG_1306.jpg
+car06,yes,Mazda5,open lot,blur,mild,IMG_1307.HEIC,car06/blur_IMG_1307.HEIC,2026:11:24 21:28:55,0.0667,3200,26.4,0.75,46.0,,IMG_1307.jpg
+car06,yes,Mazda5,open lot,darkblur,"very dark, heavy",IMG_1310.HEIC,car06/darkblur_IMG_1310.HEIC,2026:11:24 21:29:43,0.0333,800,0.4,0.11,4.1,,IMG_1310.jpg
+car06,yes,Mazda5,open lot,darkblur,"very dark, mild",IMG_1311.HEIC,car06/darkblur_IMG_1311.HEIC,2026:11:24 21:29:46,0.0333,800,0.4,0.34,4.8,,IMG_1311.jpg
+car07,yes,Mazda CX-5,open lot,ref,,IMG_1312.HEIC,car07/ref_IMG_1312.HEIC,2026:11:24 21:30:58,0.0667,8000,27.6,0.95,242.6,,IMG_1312.jpg
+car07,yes,Mazda CX-5,open lot,dark,very dark,IMG_1313.HEIC,car07/dark_IMG_1313.HEIC,2026:11:24 21:31:04,0.0357,1000,0.6,0.81,7.5,,IMG_1313.jpg
+car07,yes,Mazda CX-5,open lot,dark,dark,IMG_1314.HEIC,car07/dark_IMG_1314.HEIC,2026:11:24 21:31:10,0.0625,1000,1.0,0.93,13.5,,IMG_1314.jpg
+car07,yes,Mazda CX-5,open lot,blur,mild,IMG_1316.HEIC,car07/blur_IMG_1316.HEIC,2026:11:24 21:31:28,0.0667,8000,29.9,0.82,85.4,blur not horizontal,IMG_1316.jpg
+car07,yes,Mazda CX-5,open lot,blur,heavy,IMG_1318.HEIC,car07/blur_IMG_1318.HEIC,2026:11:24 21:31:53,0.0667,8000,28.0,0.11,74.6,,IMG_1318.jpg
+car07,yes,Mazda CX-5,open lot,blur,mild,IMG_1319.HEIC,car07/blur_IMG_1319.HEIC,2026:11:24 21:32:12,0.0667,8000,28.5,0.33,51.9,,IMG_1319.jpg
+car07,yes,Mazda CX-5,open lot,blur,mild,IMG_1320.HEIC,car07/blur_IMG_1320.HEIC,2026:11:24 21:32:15,0.0667,8000,28.5,0.58,78.3,,IMG_1320.jpg
+car07,yes,Mazda CX-5,open lot,blur,heavy,IMG_1321.HEIC,car07/blur_IMG_1321.HEIC,2026:11:24 21:32:32,0.0667,8000,25.9,0.13,61.4,,IMG_1321.jpg
+car07,yes,Mazda CX-5,open lot,blur,mild,IMG_1323.HEIC,car07/blur_IMG_1323.HEIC,2026:11:24 21:32:44,0.0667,8000,26.3,0.53,77.8,mild blur,IMG_1323.jpg
+car07,yes,Mazda CX-5,open lot,darkblur,"dark, heavy",IMG_1324.HEIC,car07/darkblur_IMG_1324.HEIC,2026:11:24 21:33:26,0.0667,1600,1.5,0.06,4.4,,IMG_1324.jpg
+car07,yes,Mazda CX-5,open lot,darkblur,"dark, heavy",IMG_1325.HEIC,car07/darkblur_IMG_1325.HEIC,2026:11:24 21:33:29,0.0667,1600,1.6,0.17,3.2,,IMG_1325.jpg
+car08,yes,Mazda Protege,open lot,ref,,IMG_1326.HEIC,car08/ref_IMG_1326.HEIC,2026:11:24 21:33:47,0.0667,5000,29.2,0.45,182.8,,IMG_1326.jpg
+car08,yes,Mazda Protege,open lot,dark,very dark,IMG_1327.HEIC,car08/dark_IMG_1327.HEIC,2026:11:24 21:34:05,0.025,640,0.4,1.04,9.6,,IMG_1327.jpg
+car08,yes,Mazda Protege,open lot,dark,dark,IMG_1328.HEIC,car08/dark_IMG_1328.HEIC,2026:11:24 21:34:11,0.0333,800,1.0,1.1,23.2,,IMG_1328.jpg
+car08,yes,Mazda Protege,open lot,dark,very dark,IMG_1329.HEIC,car08/dark_IMG_1329.HEIC,2026:11:24 21:34:18,0.0238,500,0.2,0.98,6.5,,IMG_1329.jpg
+car08,yes,Mazda Protege,open lot,darkblur,"very dark, mild",IMG_1330.HEIC,car08/darkblur_IMG_1330.HEIC,2026:11:24 21:34:26,0.0333,800,0.8,1.2,14.2,very dark; blur judged visually,IMG_1330.jpg
+car08,yes,Mazda Protege,open lot,darkblur,"very dark, mild",IMG_1331.HEIC,car08/darkblur_IMG_1331.HEIC,2026:11:24 21:34:28,0.0333,800,0.9,0.94,18.5,very dark; blur judged visually,IMG_1331.jpg
+car08,yes,Mazda Protege,open lot,blur,heavy,IMG_1332.HEIC,car08/blur_IMG_1332.HEIC,2026:11:24 21:34:52,0.0667,4000,27.3,0.13,58.4,,IMG_1332.jpg
+car08,yes,Mazda Protege,open lot,blur,heavy,IMG_1334.HEIC,car08/blur_IMG_1334.HEIC,2026:11:24 21:35:14,0.0667,5000,30.2,0.05,36.9,,IMG_1334.jpg
+car08,yes,Mazda Protege,open lot,blur,mild,IMG_1335.HEIC,car08/blur_IMG_1335.HEIC,2026:11:24 21:35:16,0.0667,5000,32.5,0.15,56.8,,IMG_1335.jpg
+car09,check,Honda Civic,open lot,ref,,IMG_1336.HEIC,car09/ref_IMG_1336.HEIC,2026:11:24 21:36:09,0.0667,5000,41.9,0.51,302.7,,IMG_1336.jpg
+car09,check,Honda Civic,open lot,dark,very dark,IMG_1337.HEIC,car09/dark_IMG_1337.HEIC,2026:11:24 21:36:17,0.0455,1000,0.6,0.86,20.0,,IMG_1337.jpg
+car09,check,Honda Civic,open lot,dark,very dark,IMG_1338.HEIC,car09/dark_IMG_1338.HEIC,2026:11:24 21:36:20,0.0333,1000,0.2,0.96,11.8,,IMG_1338.jpg
+car09,check,Honda Civic,open lot,blur,heavy,IMG_1339.HEIC,car09/blur_IMG_1339.HEIC,2026:11:24 21:36:52,0.0667,6400,39.4,0.08,78.8,,IMG_1339.jpg
+car09,check,Honda Civic,open lot,blur,mild,IMG_1340.HEIC,car09/blur_IMG_1340.HEIC,2026:11:24 21:36:53,0.0667,6400,39.0,0.27,75.9,,IMG_1340.jpg
+car09,check,Honda Civic,open lot,blur,mild,IMG_1341.HEIC,car09/blur_IMG_1341.HEIC,2026:11:24 21:36:55,0.0667,6400,40.1,0.3,96.1,,IMG_1341.jpg
+car09,check,Honda Civic,open lot,blur,heavy,IMG_1344.HEIC,car09/blur_IMG_1344.HEIC,2026:11:24 21:38:01,0.0667,6400,38.8,0.07,82.5,,IMG_1344.jpg
+car10,yes,Toyota RAV4,open lot,ref,,IMG_1346.HEIC,car10/ref_IMG_1346.HEIC,2026:11:24 21:39:35,0.0667,6400,30.7,0.42,216.2,,IMG_1346.jpg
+car10,yes,Toyota RAV4,open lot,dark,very dark,IMG_1347.HEIC,car10/dark_IMG_1347.HEIC,2026:11:24 21:39:40,0.0476,1000,0.4,0.87,12.1,,IMG_1347.jpg
+car10,yes,Toyota RAV4,open lot,dark,very dark,IMG_1348.HEIC,car10/dark_IMG_1348.HEIC,2026:11:24 21:39:43,0.0333,800,0.1,1.05,6.5,,IMG_1348.jpg
+car10,yes,Toyota RAV4,open lot,blur,heavy,IMG_1349.HEIC,car10/blur_IMG_1349.HEIC,2026:11:24 21:39:52,0.0667,8000,33.1,0.05,95.1,,IMG_1349.jpg
+car10,yes,Toyota RAV4,open lot,blur,heavy,IMG_1350.HEIC,car10/blur_IMG_1350.HEIC,2026:11:24 21:39:54,0.0667,8000,35.0,0.09,100.0,,IMG_1350.jpg
+car10,yes,Toyota RAV4,open lot,blur,mild,IMG_1351.HEIC,car10/blur_IMG_1351.HEIC,2026:11:24 21:40:05,0.0667,8000,34.5,0.17,85.6,,IMG_1351.jpg
+car10,yes,Toyota RAV4,open lot,blur,mild,IMG_1352.HEIC,car10/blur_IMG_1352.HEIC,2026:11:24 21:40:09,0.0667,8000,34.9,0.15,86.2,,IMG_1352.jpg
+car10,yes,Toyota RAV4,open lot,blur,heavy,IMG_1353.HEIC,car10/blur_IMG_1353.HEIC,2026:11:24 21:40:10,0.0667,8000,35.9,0.12,78.4,,IMG_1353.jpg
+car10,yes,Toyota RAV4,open lot,darkblur,"very dark, mild",IMG_1355.HEIC,car10/darkblur_IMG_1355.HEIC,2026:11:24 21:40:42,0.0625,1000,0.7,0.29,8.4,,IMG_1355.jpg
+car10,yes,Toyota RAV4,open lot,darkblur,"very dark, mild",IMG_1356.HEIC,car10/darkblur_IMG_1356.HEIC,2026:11:24 21:40:51,0.0417,1000,0.3,0.23,4.4,,IMG_1356.jpg
+car10,yes,Toyota RAV4,open lot,darkblur,"very dark, heavy",IMG_1357.HEIC,car10/darkblur_IMG_1357.HEIC,2026:11:24 21:40:52,0.0417,1000,0.3,0.07,3.4,,IMG_1357.jpg
+car11,yes,Mazda3,open lot,ref,,IMG_1359.HEIC,car11/ref_IMG_1359.HEIC,2026:11:24 21:47:25,0.0667,6400,31.8,0.75,267.9,,IMG_1359.jpg
+car11,yes,Mazda3,open lot,dark,very dark,IMG_1360.HEIC,car11/dark_IMG_1360.HEIC,2026:11:24 21:47:30,0.0385,1000,0.5,1.58,14.8,,IMG_1360.jpg
+car11,yes,Mazda3,open lot,dark,very dark,IMG_1361.HEIC,car11/dark_IMG_1361.HEIC,2026:11:24 21:47:33,0.0333,1000,0.4,1.83,11.7,,IMG_1361.jpg
+car11,yes,Mazda3,open lot,dark,very dark,IMG_1362.HEIC,car11/dark_IMG_1362.HEIC,2026:11:24 21:47:50,0.0435,1000,0.6,1.92,14.8,,IMG_1362.jpg
+car11,yes,Mazda3,open lot,darkblur,"very dark, mild",IMG_1363.HEIC,car11/darkblur_IMG_1363.HEIC,2026:11:24 21:47:55,0.0435,1000,0.6,0.67,5.2,,IMG_1363.jpg
+car11,yes,Mazda3,open lot,darkblur,"very dark, mild",IMG_1364.HEIC,car11/darkblur_IMG_1364.HEIC,2026:11:24 21:47:57,0.0435,1000,0.6,0.35,7.2,,IMG_1364.jpg
+car11,yes,Mazda3,open lot,blur,mild,IMG_1365.HEIC,car11/blur_IMG_1365.HEIC,2026:11:24 21:48:13,0.0667,6400,32.4,0.36,69.4,,IMG_1365.jpg
+car11,yes,Mazda3,open lot,blur,heavy,IMG_1368.HEIC,car11/blur_IMG_1368.HEIC,2026:11:24 21:48:39,0.0667,6400,35.1,0.05,74.7,,IMG_1368.jpg
+car11,yes,Mazda3,open lot,blur,heavy,IMG_1369.HEIC,car11/blur_IMG_1369.HEIC,2026:11:24 21:48:41,0.0667,6400,33.5,0.11,90.2,,IMG_1369.jpg
+car11,yes,Mazda3,open lot,blur,heavy,IMG_1370.HEIC,car11/blur_IMG_1370.HEIC,2026:11:24 21:48:42,0.0667,6400,33.4,0.13,94.7,,IMG_1370.jpg
+car12,yes,Nissan Kicks,open lot,ref,,IMG_1371.HEIC,car12/ref_IMG_1371.HEIC,2026:11:24 21:55:27,0.0667,4000,45.2,0.85,283.6,,IMG_1371.jpg
+car12,yes,Nissan Kicks,open lot,dark,very dark,IMG_1372.HEIC,car12/dark_IMG_1372.HEIC,2026:11:24 21:55:31,0.0333,1000,0.9,0.74,7.8,,IMG_1372.jpg
+car13,yes,Honda CR-V (red),open lot,ref,,IMG_1373.HEIC,car13/ref_IMG_1373.HEIC,2026:11:24 21:58:39,0.0667,5000,46.6,0.48,289.8,,IMG_1373.jpg
+car13,yes,Honda CR-V (red),open lot,dark,very dark,IMG_1374.HEIC,car13/dark_IMG_1374.HEIC,2026:11:24 21:58:48,0.0333,1000,0.2,0.65,7.4,,IMG_1374.jpg
+car13,yes,Honda CR-V (red),open lot,dark,very dark,IMG_1375.HEIC,car13/dark_IMG_1375.HEIC,2026:11:24 21:58:51,0.0333,640,0.1,0.77,4.3,,IMG_1375.jpg
+car13,yes,Honda CR-V (red),open lot,darkblur,"very dark, mild",IMG_1376.HEIC,car13/darkblur_IMG_1376.HEIC,2026:11:24 21:59:04,0.0333,800,0.1,0.17,5.3,,IMG_1376.jpg
+car13,yes,Honda CR-V (red),open lot,darkblur,"very dark, heavy",IMG_1377.HEIC,car13/darkblur_IMG_1377.HEIC,2026:11:24 21:59:05,0.0333,800,0.1,0.12,5.8,,IMG_1377.jpg
+car13,yes,Honda CR-V (red),open lot,blur,heavy,IMG_1378.HEIC,car13/blur_IMG_1378.HEIC,2026:11:24 21:59:34,0.0667,5000,40.8,0.07,107.8,,IMG_1378.jpg
+car13,yes,Honda CR-V (red),open lot,blur,heavy,IMG_1379.HEIC,car13/blur_IMG_1379.HEIC,2026:11:24 21:59:35,0.0667,5000,41.9,0.07,100.6,,IMG_1379.jpg
+car13,yes,Honda CR-V (red),open lot,blur,heavy,IMG_1381.HEIC,car13/blur_IMG_1381.HEIC,2026:11:24 22:00:00,0.0667,4000,43.5,0.11,99.0,,IMG_1381.jpg
+car13,yes,Honda CR-V (red),open lot,blur,mild,IMG_1382.HEIC,car13/blur_IMG_1382.HEIC,2026:11:24 22:00:02,0.0667,5000,43.2,0.23,78.2,,IMG_1382.jpg
+car14,yes,Chevrolet Trax,open lot,ref,,IMG_1384.HEIC,car14/ref_IMG_1384.HEIC,2026:11:24 22:01:03,0.0667,8000,33.9,0.54,199.7,,IMG_1384.jpg
+car14,yes,Chevrolet Trax,open lot,dark,very dark,IMG_1385.HEIC,car14/dark_IMG_1385.HEIC,2026:11:24 22:01:12,0.05,1000,0.2,0.64,5.4,,IMG_1385.jpg
+car14,yes,Chevrolet Trax,open lot,dark,very dark,IMG_1386.HEIC,car14/dark_IMG_1386.HEIC,2026:11:24 22:01:16,0.0333,800,0.0,0.62,2.0,almost black,IMG_1386.jpg
+car14,yes,Chevrolet Trax,open lot,darkblur,"very dark, mild",IMG_1387.HEIC,car14/darkblur_IMG_1387.HEIC,2026:11:24 22:01:24,0.05,800,0.2,0.25,3.6,,IMG_1387.jpg
+car14,yes,Chevrolet Trax,open lot,darkblur,"very dark, heavy",IMG_1388.HEIC,car14/darkblur_IMG_1388.HEIC,2026:11:24 22:01:25,0.05,800,0.2,0.11,3.8,,IMG_1388.jpg
+car14,yes,Chevrolet Trax,open lot,blur,heavy,IMG_1389.HEIC,car14/blur_IMG_1389.HEIC,2026:11:24 22:01:45,0.0667,8000,32.9,0.08,66.1,,IMG_1389.jpg
+car14,yes,Chevrolet Trax,open lot,blur,heavy,IMG_1390.HEIC,car14/blur_IMG_1390.HEIC,2026:11:24 22:01:48,0.0667,8000,33.0,0.07,73.5,,IMG_1390.jpg
+car14,yes,Chevrolet Trax,open lot,blur,mild,IMG_1391.HEIC,car14/blur_IMG_1391.HEIC,2026:11:24 22:02:06,0.0667,8000,34.0,0.18,90.8,,IMG_1391.jpg
+car15,check,Honda CR-V (white),open lot,ref,,IMG_1392.HEIC,car15/ref_IMG_1392.HEIC,2026:11:24 22:07:04,0.0667,8000,28.1,0.5,99.6,,IMG_1392.jpg
+car15,check,Honda CR-V (white),open lot,blur,heavy,IMG_1393.HEIC,car15/blur_IMG_1393.HEIC,2026:11:24 22:07:09,0.0667,8000,28.6,0.08,26.6,,IMG_1393.jpg
+car15,check,Honda CR-V (white),open lot,blur,heavy,IMG_1394.HEIC,car15/blur_IMG_1394.HEIC,2026:11:24 22:07:16,0.0667,8000,28.2,0.09,28.1,,IMG_1394.jpg
+car15,check,Honda CR-V (white),open lot,blur,heavy,IMG_1395.HEIC,car15/blur_IMG_1395.HEIC,2026:11:24 22:07:21,0.0667,8000,28.7,0.07,28.7,,IMG_1395.jpg
+car15,check,Honda CR-V (white),open lot,blur,mild,IMG_1396.HEIC,car15/blur_IMG_1396.HEIC,2026:11:24 22:07:52,0.0667,8000,29.1,0.17,24.1,,IMG_1396.jpg
+car15,check,Honda CR-V (white),open lot,dark,very dark,IMG_1398.HEIC,car15/dark_IMG_1398.HEIC,2026:11:24 22:08:34,0.0333,1000,0.1,1.45,2.7,,IMG_1398.jpg
+car15,check,Honda CR-V (white),open lot,dark,very dark,IMG_1399.HEIC,car15/dark_IMG_1399.HEIC,2026:11:24 22:08:38,0.0333,640,0.0,1.57,2.1,almost black,IMG_1399.jpg
+car15,check,Honda CR-V (white),open lot,dark,very dark,IMG_1400.HEIC,car15/dark_IMG_1400.HEIC,2026:11:24 22:08:53,0.0417,1000,0.3,1.09,3.0,,IMG_1400.jpg
