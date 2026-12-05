@@ -8,7 +8,7 @@ We measure whether low-light enhancement and motion deblurring make a **frozen**
 - the recognizer: LPRNet for Chinese CCPD plates, PP-OCR via RapidOCR for our US plates;
 - the metric: exact plate accuracy, plus paired fixed/broken counts and a McNemar test.
 
-We run this on 1,693 CCPD test plates and on 131 night photos of 14 cars that we took ourselves.
+We run this on 1,693 CCPD test plates and on 130 night photos of 14 cars that we took ourselves.
 
 - Report: [`report/ECE253_Final_Report_love.pdf`](report/ECE253_Final_Report_love.pdf)
 - Slides: [`presentation/ECE253_Final_love.pdf`](presentation/ECE253_Final_love.pdf)
@@ -21,7 +21,7 @@ We run this on 1,693 CCPD test plates and on 131 night photos of 14 cars that we
 | CCPD test (1,693), LPRNet | 27.6% | all ≤ 26.7% | **TD-CE 30.3%** (p = 0.003); brightness router 29.6% (p < 0.001) |
 | Our blur shots (56), PP-OCR | 10.7% | DeblurGAN-v2 14.3% | **OCR-chosen PSF + DeblurGAN-v2 16.1%** |
 | CCPD-Blur (500), LPRNet | 12.0% | DeblurGAN-v2 11.2% | gate keeps the input: 12.0% |
-| Our dark + blur shots (22), PP-OCR | 0% | enhance only 13.6% | (enhance first) |
+| Our dark + blur shots (22), PP-OCR | 0% | enhance only 13.6% | (enhancement only) |
 | CCPD-Challenge (300), LPRNet | 34.7% | DeblurGAN-v2 only 36.3% | (learned deblurring only) |
 
 Takeaways:
@@ -29,7 +29,7 @@ Takeaways:
 - Enhancement helps when the artifact hides the plate, and costs 1–3 points on ordinary plates.
 - An enhancer trained through the recognizer's own loss (TD-CE) is the only one that beats no processing on CCPD, but it is tied to that recognizer.
 - Blind deconvolution hurts recognition on both datasets.
-- With both artifacts, fix brightness first.
+- With both artifacts, the dominant one decides: enhance near-black plates, use learned deblurring on brighter ones, and avoid blind deconvolution.
 
 ## Repository layout
 
